@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS Productivity Companion",
+  "description": "Advanced AI-powered productivity co-pilot with task breakdown, priority scheduling, Pomodoro, and habit tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
